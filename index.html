@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Survey Redirect</title>
+</head>
+<body>
+
+<script>
+  const stressLink = "https://docs.google.com/forms/d/e/1FAIpQLScS98Fsbeydwj8DF7be9ynkzn8HFw4d3PB6hLAWxqZICi4M9A/viewform?usp=header";
+  const controlLink = "https://docs.google.com/forms/d/e/1FAIpQLSchqyVaQcnw9lNqONQrBdJVPK1QPjwDmn3jgCp6d1ezp7Ma3A/viewform?usp=header";
+
+  const group = Math.random() < 0.5 ? "stress" : "control";
+
+  if (group === "stress") {
+    window.location.href = stressLink;
+  } else {
+    window.location.href = controlLink;
+  }
+</script>
+
+<p>Redirecting...</p>
+
+</body>
+</html>
